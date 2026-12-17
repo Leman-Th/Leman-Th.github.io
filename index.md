@@ -23,18 +23,24 @@ TBC
 
 ## Invited speakers
 
+- Bernd Rosenow (Leipzig)
 - Claire Boyer (Orsay)
+- Daniel Kunin (Berkeley)
 - Fanghui Liu (Jiao Tong)
-- Lei Wu (Peking)
-- Stefano Sarao Mannelli (Chalmers)
-- Murat Erdogdu	(Toronto)
+- Gabriel Peyré (ENS Paris)
+- Ilias Zadik (Yale)
 - Jean-Christophe Mourrat (ENS Lyon)
-- Gabriel Peyré	(ENS Paris)
+- Jerome Garnier-Brun (Bocconi)
 - Julia Kempe (NYU)
-- Theodor Misiakiewicz (Yale)
+- Lei Wu (Peking)
 - Lorenzo Rosasco (Genova)
-- Stéphane Mallat (ENS Paris)
+- Luca Saglietti (Bocconi)
+- Marc Lelarge (INRIA & ENS Paris)
+- Murat Erdogdu (Toronto)
 - Sebastian Goldt (SISSA)
+- Stefano Sarao Mannelli (Chalmers)
+- Stéphane Mallat (ENS Paris)
+- Theodor Misiakiewicz (Yale)
 
 ## Organisers
 
